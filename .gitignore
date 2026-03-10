@@ -1,0 +1,33 @@
+# Secrets — NEVER commit these
+.env
+*.env
+.env.*
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# Vector database
+chroma_db/
+
+# Sample documents
+data/
+
+# Docker
+.dockerignore
+
+# Mac
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
